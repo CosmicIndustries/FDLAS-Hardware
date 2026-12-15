@@ -1,9 +1,8 @@
 # Prototype Selection — Engineering Decision Record 0001
 
-**Related system context:** [SGDE platform vision](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/platform-vision.md) · [FDLAS software architecture](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/architecture.md) · [FDLAS telemetry contract](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/telemetry-contract.md)
+**Related FDLAS software:** [architecture](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/architecture.md) · [telemetry contract](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/telemetry-contract.md)
 
-**Hardware/software boundary:** this is an optional physical acquisition path. Initial development and validation use FlightGear simulation data; no hardware is needed for the first FDLAS milestones.
-
+**Hardware/software boundary:** this is an optional physical acquisition path. Initial FDLAS development and validation use FlightGear/SimGear simulation data; no hardware is needed for the current software milestones.
 
 **Status:** Provisional selection for bench prototype  
 **Decision:** Use a Teensy 4.1 as the first acquisition-controller platform. Do not design the custom PCB yet.
