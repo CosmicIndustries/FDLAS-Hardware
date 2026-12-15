@@ -1,0 +1,32 @@
+# Build outputs
+build/
+dist/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Firmware / embedded build outputs
+.pio/
+.platformio/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.a
+
+# EDA generated / temporary files (keep native design sources)
+*.lck
+*.log
+*.bak
+*~
+
+# Local test captures and secrets
+captures/
+*.raw
+*.dat
+.env
+.env.*
+!.env.example
