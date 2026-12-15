@@ -2,10 +2,9 @@
 
 **Optional physical acquisition hardware for the Flight Dynamics & Landing Analysis System (FDLAS).**
 
-FDLAS is the first aviation-domain module in the broader SimGear Development Environment (SGDE) direction. Initial development starts in FlightGear; this hardware project is not required for the first software milestones.
+FDLAS software is being developed and tested initially in FlightGear/SimGear. This hardware repository is a separate, optional physical-acquisition path; it is not required for the current software milestones.
 
 - **FDLAS software:** https://github.com/CosmicIndustries/Open-FOQA
-- **SGDE platform vision:** https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/platform-vision.md
 - **FDLAS software architecture:** https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/architecture.md
 - **FDLAS telemetry contract:** https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/telemetry-contract.md
 
@@ -13,12 +12,12 @@ FDLAS is the first aviation-domain module in the broader SimGear Development Env
 
 ## Development sequence
 
-1. Develop the first acquisition and analysis workflow using FlightGear simulation data.
-2. Validate FDLAS telemetry semantics and event analysis using repeatable simulator scenarios.
+1. Develop the FDLAS acquisition and analysis workflow using FlightGear simulation data.
+2. Validate telemetry semantics and event analysis using repeatable simulator scenarios.
 3. Build this physical recorder as an optional bench project to compare simulated data with independent measurements.
 4. Consider hardware-in-the-loop only after the interfaces and safety boundaries are explicit.
 
-No hardware purchase is required to begin FDLAS or SGDE development.
+No hardware purchase is required for the current FDLAS software work.
 
 ## Current prototype direction
 
