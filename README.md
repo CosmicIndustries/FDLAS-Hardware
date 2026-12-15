@@ -1,6 +1,6 @@
 # FDLAS Hardware
 
-**Optional physical acquisition hardware for the Flight Dynamics & Landing Analysis System (FDLAS).**
+**Optional physical acquisition hardware for the Flight Dynamics and Loads Analysis System (FDLAS).**
 
 FDLAS software is being developed and tested initially in FlightGear/SimGear. This hardware repository is a separate, optional physical-acquisition path; it is not required for the current software milestones.
 
