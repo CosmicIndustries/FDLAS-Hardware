@@ -1,9 +1,8 @@
 # FDLAS Bench Validation Protocol — Prototype 0
 
-**Related software:** [FDLAS repository](https://github.com/CosmicIndustries/Open-FOQA) · [SGDE platform vision](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/platform-vision.md) · [Telemetry contract](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/telemetry-contract.md)
+**Related software:** [FDLAS repository](https://github.com/CosmicIndustries/Open-FOQA) · [telemetry contract](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/telemetry-contract.md)
 
-This protocol validates the optional physical recorder after the FlightGear-first software vertical slice. Simulator-based tests and physical bench tests must be reported separately.
-
+This protocol validates the optional physical recorder after the FlightGear/SimGear-based FDLAS software workflow has established the data contract and analysis needs. Simulator-based tests and physical bench tests must be reported separately.
 
 **Status:** Test protocol draft; no physical test results are claimed.
 
