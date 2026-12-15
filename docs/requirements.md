@@ -1,5 +1,8 @@
 # Hardware Requirements — Initial Draft
 
+**System context:** FDLAS begins with FlightGear simulation telemetry. These requirements apply to a later optional physical acquisition path. See the [SGDE platform vision](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/platform-vision.md), [FDLAS software architecture](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/architecture.md), and [telemetry contract](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/telemetry-contract.md).
+
+
 This is a requirements baseline, not a claim that any candidate device meets these targets. Values below are open engineering questions until validated against the analysis use cases and candidate sensor datasheets.
 
 ## Measurement requirements
