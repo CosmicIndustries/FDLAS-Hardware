@@ -1,10 +1,8 @@
 # Hardware Architecture
 
-## Role in the wider development simulator
+## Role within FDLAS
 
-This repository contains the optional physical acquisition path for FDLAS. The initial FDLAS development path is FlightGear-first; simulator telemetry is the first source, and this hardware is not required for the first software milestones.
-
-FDLAS is the first aviation-domain module in the broader [SGDE platform direction](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/platform-vision.md). The SGDE platform may eventually connect simulation models, engineering experiments, and physical prototypes across multiple invention domains.
+This repository contains the optional physical acquisition path for FDLAS. The initial FDLAS development and validation path uses FlightGear/SimGear simulation data; this hardware is not required for the current software milestones.
 
 ## 1. Responsibility
 
@@ -59,7 +57,7 @@ Specify timestamp source, resolution, expected accuracy/uncertainty, synchroniza
 
 Hardware may use a compact binary format internally, but exported records must map unambiguously to the canonical FDLAS contract, including units, frame (FRD), sensor identity and calibration, sample timing, validity and saturation flags, and raw versus derived measurements.
 
-See the software [architecture](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/architecture.md) and [telemetry contract](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/telemetry-contract.md).
+See the FDLAS software [architecture](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/architecture.md) and [telemetry contract](https://github.com/CosmicIndustries/Open-FOQA/blob/main/docs/telemetry-contract.md).
 
 ## 7. Software / hardware separation
 
