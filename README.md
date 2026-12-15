@@ -71,3 +71,11 @@ The software interface is defined in the FDLAS software repository's versioned t
 This is an experimental instrumentation project, not a certified flight data recorder, structural-load monitor, or approved aircraft system. A bench prototype must not be connected to or installed in an aircraft in a way that affects aircraft systems or airworthiness. Any actual-aircraft installation, wiring, mounting, or electrical connection requires appropriate review and authorization by the aircraft owner/operator and qualified maintenance personnel.
 
 Initial development should use bench fixtures and FlightGear-generated reference data.
+
+
+## Relationship to upstream
+
+The software repository originated as a fork of JA3297/Open-FOQA. The upstream tree contains only a README, license, and repository metadata files; it provides no reusable firmware, sensor drivers, PCB design, enclosure CAD, BOM, sample data, or analysis code. Its useful contribution is the initial concept: a low-cost GA flight-data recorder paired with a separate analysis pipeline. Those proposed features are treated as design intentions, not verified capabilities.
+
+Upstream audit: https://github.com/JA3297/Open-FOQA
+Software: https://github.com/CosmicIndustries/Open-FOQA
