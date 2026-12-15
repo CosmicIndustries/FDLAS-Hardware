@@ -7,7 +7,19 @@ This repository contains the physical recorder and sensor-side implementation. I
 - **Software:** https://github.com/CosmicIndustries/Open-FOQA
 - **Hardware:** https://github.com/CosmicIndustries/FDLAS-Hardware
 
-> **Status:** architecture and engineering scaffold only. No selected hardware design, tested prototype, flight-test validation, aircraft approval, or certified function is claimed.
+> **Status:** architecture and engineering scaffold. The Teensy 4.1 is the provisional bench-prototype controller selection. No sensor has been finalized, no physical prototype has been tested, and no flight-test validation, aircraft approval, or certified function is claimed.
+
+## Current prototype direction
+
+The first balanced bench prototype will use a Teensy 4.1 development board, an independently selected external 6-axis IMU, a UART GNSS receiver, a barometric pressure sensor, and local microSD recording. Removable storage is the initial data-export path; wireless is deferred.
+
+The controller choice is provisional and must be confirmed by sustained end-to-end bench measurements. Sensor part numbers and acquisition rates remain open pending datasheet comparison and bench characterization.
+
+See:
+- [Prototype selection decision](docs/prototype-selection.md)
+- [Bench validation protocol](docs/bench-validation.md)
+- [Hardware requirements](docs/requirements.md)
+- [Sensor evaluation](docs/sensor-evaluation.md)
 
 ## Design boundary
 
@@ -15,67 +27,16 @@ The hardware system acquires, timestamps, calibrates, validates, buffers, stores
 
 Hardware should not make pilot-performance judgments or label events as "hard landings". It should faithfully preserve measurements and metadata.
 
-## Initial system concept
+## Measurement conventions
 
-Potential instrumentation elements, subject to requirements and bench evaluation:
+The planned body frame is FRD: X forward, Y right, Z down. Raw accelerometer samples are specific force, not automatically gravity-compensated acceleration. Gyroscopes report angular rate, not attitude. Sensor orientation, mounting location, calibration, and sample-clock metadata are essential.
 
-- 6-axis MEMS IMU (3-axis accelerometer + 3-axis gyroscope)
-- GNSS receiver
-- Barometric pressure sensor
-- Microcontroller / acquisition processor
-- Local nonvolatile storage
-- Real-time clock or disciplined timestamp source
-- Independent power supply and protection
-- USB or other documented data interface
+The software interface is the versioned telemetry contract in the software repository. Hardware-side encoders must conform to that contract or provide a documented adapter mapping.
 
-These are candidates, not finalized component selections. Sensor ranges, noise, bandwidth, temperature behavior, timestamp performance, storage integrity, and mounting sensitivity must be assessed before part selection.
+## Safety boundary
 
-## Repository map
+This is experimental instrumentation, not a certified flight data recorder, structural-load monitor, or approved aircraft system. Initial development is restricted to bench fixtures and simulator-generated reference data. Any actual-aircraft installation, wiring, mounting, or electrical connection requires appropriate owner/operator authorization and qualified maintenance review.
 
-```text
-.
-├── docs/
-│   ├── architecture.md
-│   ├── requirements.md
-│   ├── sensor-evaluation.md
-│   ├── calibration.md
-│   ├── data-interface.md
-│   └── test-plan.md
-├── firmware/
-│   └── README.md
-├── electronics/
-│   └── README.md
-├── mechanical/
-│   └── README.md
-├── bom/
-│   └── README.md
-├── test/
-│   ├── bench/
-│   └── fixtures/
-└── README.md
-```
+## Origin
 
-## Measurement and coordinate conventions
-
-The planned body frame is FRD:
-- X positive forward
-- Y positive right
-- Z positive down
-
-Raw accelerometer samples are specific force, not automatically gravity-compensated acceleration. Gyroscopes report angular rate, not attitude. Sensor orientation, mounting location, calibration, and sample-clock metadata are essential.
-
-The software interface is defined in the FDLAS software repository's versioned telemetry contract. Hardware-side encoders must conform to that contract or provide a documented adapter mapping.
-
-## Safety and installation boundary
-
-This is an experimental instrumentation project, not a certified flight data recorder, structural-load monitor, or approved aircraft system. A bench prototype must not be connected to or installed in an aircraft in a way that affects aircraft systems or airworthiness. Any actual-aircraft installation, wiring, mounting, or electrical connection requires appropriate review and authorization by the aircraft owner/operator and qualified maintenance personnel.
-
-Initial development should use bench fixtures and FlightGear-generated reference data.
-
-
-## Relationship to upstream
-
-The software repository originated as a fork of JA3297/Open-FOQA. The upstream tree contains only a README, license, and repository metadata files; it provides no reusable firmware, sensor drivers, PCB design, enclosure CAD, BOM, sample data, or analysis code. Its useful contribution is the initial concept: a low-cost GA flight-data recorder paired with a separate analysis pipeline. Those proposed features are treated as design intentions, not verified capabilities.
-
-Upstream audit: https://github.com/JA3297/Open-FOQA
-Software: https://github.com/CosmicIndustries/Open-FOQA
+The software repository originated as a fork of JA3297/Open-FOQA. The upstream tree contained no reusable firmware, sensor drivers, PCB design, enclosure CAD, BOM, sample data, or analysis code. Its contribution is the initial concept, not a functioning implementation.
